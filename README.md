@@ -1,4 +1,4 @@
-# Hi, I'm Erdenebayar (Baska) 👋
+# Hi, I'm Baasandorj (Baska) 👋
 
 Full-stack developer in Ulaanbaatar, Mongolia. I build web and mobile apps with **React, Next.js, React Native, Node.js and PostgreSQL**, and I ship everything to production through GitHub → Vercel CI/CD.
 
