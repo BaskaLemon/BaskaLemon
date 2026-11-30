@@ -15,7 +15,7 @@ Full-stack developer in Ulaanbaatar, Mongolia. I build web and mobile apps with 
 | --- | --- | --- | --- |
 | **Junior Astronaut 3D** | 3D browser game where kids run a Mars outpost, using live NASA solar-flare data. Built for NASA Space Apps 2026. | Three.js, React | [Live](https://lucky-mars.vercel.app/) · [Code](https://github.com/azaanm7/LUCKY) |
 | **KIZZ** | Turns notes into AI quizzes you play live with friends. I built the classroom side: join codes, assignments, auto-grading, gradebook with CSV export. | Next.js, AI | [Live](https://kizz-project.vercel.app/) · [Code](https://github.com/BaskaLemon/KIZZ) |
-| **LevelUp** | Diagnoses a student's weak math topics and guides them with an AI tutor that doesn't hand out answers. | Next.js, Supabase, AI | [Live](https://pinequest-s5-episode-2-team-4.vercel.app/) |
+| **LevelUp** | Diagnoses a student's weak math topics and guides them with an AI tutor that doesn't hand out answers. | Next.js, Supabase, AI | [Live](https://pinequest-s5-episode-2-team-4.vercel.app/) · [Code](https://github.com/pinecone-studio/pinequest-s5-episode-2-team-4) |
 | **ClassPulse AI** | Flags sleeping and phone-using students in real time. I labelled 800 training images across 4 classes. | Next.js, AI | [Live](https://classpulse-eosin.vercel.app/) |
 | **Atlas** | Mongolian date and activity planner with maps. Clustering 21 markers halved map render time. | React, Maps | [Live](https://react-app-9dqw.vercel.app/) |
 | **NomNom** | Food delivery storefront with auth, cart, checkout and orders. Built solo. | Next.js, Auth | [Live](https://food-deli-seven.vercel.app/) · [Code](https://github.com/BaskaLemon/food-deli) |
